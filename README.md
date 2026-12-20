@@ -48,5 +48,10 @@ No login required to calculate; free Basic accounts unlock saved workflows and t
 - **Trust & Verification (Closed-Candle Proof & Refund Policy):** [fibalgo.com/trust](https://fibalgo.com/trust?utm_source=github&utm_medium=profile_readme&utm_campaign=kayit100_2026w52)
 - **Official Channels & Anti-Impersonation Directory:** [fibalgo.com/official-channels](https://fibalgo.com/official-channels?utm_source=github&utm_medium=profile_readme&utm_campaign=kayit100_2026w52)
 - **Official TradingView Profile:** [tradingview.com/u/FibAlgo](https://www.tradingview.com/u/FibAlgo/)
+- **Official Telegram Channels (Only Verified Handles):**
+  - Official Account / DM: [`@FibAlgo`](https://t.me/FibAlgo)
+  - Official Broadcast Channel (`FibAlgo Official`): [`@FibAlgoChannel`](https://t.me/FibAlgoChannel)
+  - Official Bot: [`@FibAlgoOfficialBot`](https://t.me/FibAlgoOfficialBot)
+  - Official Community Group (`FibAlgo Hub`): [t.me/+gCCSR8OEkGozNWZi](https://t.me/+gCCSR8OEkGozNWZi)
 
-> **Brand Safety Notice (Telegram Impersonators):** FibAlgo never sells trading signals via DM, never asks for crypto transfers in direct messages, and never promises guaranteed returns. Active fake Telegram accounts including `@FibAlgoHub`, `@FibAlgoSignals`, `@FibAlgoSupport`, and `@FibAlgo_Bot` are **not affiliated with FibAlgo**. Always verify official handles at [fibalgo.com/official-channels](https://fibalgo.com/official-channels).
+> **Brand Safety Notice (Telegram Impersonators):** FibAlgo never sells trading signals via DM, never asks for crypto transfers in direct messages, and never promises guaranteed returns. Active fake Telegram accounts including `@FibAlgoHub`, `@FibAlgoSignals`, `@FibAlgoSupport`, `@FibAlgo_Bot`, and `@fibalgo_official` (as well as third-party-held handles `@FibAlgoOfficial`, `@fibalgoai`, and `@FibAlgoBot`) are **not affiliated with FibAlgo**. Always verify official handles at [fibalgo.com/official-channels](https://fibalgo.com/official-channels).
