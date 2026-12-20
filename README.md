@@ -6,7 +6,7 @@ Closed-candle TradingView Pine Script v6 indicators, free browser trading calcul
 
 ## Open-Source TradingView Indicators (Pine Script v6 · MPL-2.0)
 
-Full source code for **9 open-source Pine Script v6 indicators** matching our public TradingView publications lives in [**FibAlgo/free-tradingview-indicators**](https://github.com/FibAlgo/free-tradingview-indicators) (latest release: [`v1.2.0`](https://github.com/FibAlgo/free-tradingview-indicators/releases/tag/v1.2.0)):
+Full source code for **9 open-source Pine Script v6 indicators** matching our public TradingView publications lives in [**FibAlgo/free-tradingview-indicators**](https://github.com/FibAlgo/free-tradingview-indicators) (latest release: [`v1.3.0`](https://github.com/FibAlgo/free-tradingview-indicators/releases/tag/v1.3.0)):
 
 - **Event Stats: Up-Rate After Events vs Base Rate** — Descriptive history table comparing post-event `h`-bar returns (in ATR units, Wilson 95% interval) against an all-bars baseline (closed bars only; not a signal).
 - **ICT Session Killzones & Sweep Outcome Record** — Asia, London, and New York killzone highs/lows with historical sweep outcome counts (closed bars only).
@@ -46,4 +46,7 @@ No login required to calculate; free Basic accounts unlock saved workflows and t
 - **Web Hub Live Scanner (11-Pair Closed-Candle):** [fibalgo.com/hub/scanner](https://fibalgo.com/hub/scanner?utm_source=github&utm_medium=profile_readme&utm_campaign=kayit100_2026w52)
 - **Indicator Library:** [fibalgo.com/library](https://fibalgo.com/library?utm_source=github&utm_medium=profile_readme&utm_campaign=kayit100_2026w52)
 - **Trust & Verification (Closed-Candle Proof & Refund Policy):** [fibalgo.com/trust](https://fibalgo.com/trust?utm_source=github&utm_medium=profile_readme&utm_campaign=kayit100_2026w52)
+- **Official Channels & Anti-Impersonation Directory:** [fibalgo.com/official-channels](https://fibalgo.com/official-channels?utm_source=github&utm_medium=profile_readme&utm_campaign=kayit100_2026w52)
 - **Official TradingView Profile:** [tradingview.com/u/FibAlgo](https://www.tradingview.com/u/FibAlgo/)
+
+> **Brand Safety Notice (Telegram Impersonators):** FibAlgo never sells trading signals via DM, never asks for crypto transfers in direct messages, and never promises guaranteed returns. Active fake Telegram accounts including `@FibAlgoHub`, `@FibAlgoSignals`, `@FibAlgoSupport`, and `@FibAlgo_Bot` are **not affiliated with FibAlgo**. Always verify official handles at [fibalgo.com/official-channels](https://fibalgo.com/official-channels).
