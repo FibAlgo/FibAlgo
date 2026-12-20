@@ -6,8 +6,9 @@ Closed-candle TradingView Pine Script v6 indicators, free browser trading calcul
 
 ## Open-Source TradingView Indicators (Pine Script v6 · MPL-2.0)
 
-Full source code matching our public TradingView open-source publications lives in [**FibAlgo/free-tradingview-indicators**](https://github.com/FibAlgo/free-tradingview-indicators) (latest release: [`v1.1.0`](https://github.com/FibAlgo/free-tradingview-indicators/releases/tag/v1.1.0)):
+Full source code matching our public TradingView open-source publications lives in [**FibAlgo/free-tradingview-indicators**](https://github.com/FibAlgo/free-tradingview-indicators) (latest release: [`v1.2.0`](https://github.com/FibAlgo/free-tradingview-indicators/releases/tag/v1.2.0)):
 
+- **Event Stats: Up-Rate After Events vs Base Rate** — Descriptive history table comparing post-event `h`-bar returns (in ATR units, Wilson 95% interval) against an all-bars baseline (closed bars only; not a signal).
 - **ICT Session Killzones & Sweep Outcome Record** — Asia, London, and New York killzone highs/lows with historical sweep outcome counts (closed bars only).
 - **Previous Day and Week High-Low Outcome Record** — Tracks whether previous day/week high-low sweeps closed back inside or broke beyond the range.
 - **Closed-Candle Fib Zone Lite** — Confirmed-swing Fibonacci zones classifying each closed candle as Inside or Beyond.
