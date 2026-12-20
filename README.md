@@ -40,7 +40,7 @@ No login required to calculate; free Basic accounts unlock saved workflows and t
 ## Plans & Verification
 
 - **Free Basic Plan (`€0`):** 36 cataloged free public TradingView indicators (9 open-source Pine Script v6 on GitHub), 5 zero-login browser calculators in 24+ languages, and Web Hub Scanner (`BTC/ETH/SOL` guest preview + `PAXG` Gold & `EUR/USDT` free account).
-- **Ultimate & Lifetime:** Single transparent paid tier (`€49.99/mo`, `€119.99/3m`, `€399.99/12m`) or **Lifetime (`€719.99` one-time — unlike LuxAlgo, ChartPrime, or Flux Charts, which are recurring-only)**, `+ EU VAT where applicable`, billed via Merchant of Record **CopeCart** (3-day / 72-hour money-back guarantee on first card/PayPal payment).
+- **Ultimate & Lifetime:** Single transparent paid tier (`€49.99/mo`, `€119.99/3m`, `€399.99/12m`) or **Lifetime (`€719.99` one-time — LuxAlgo & ChartPrime offer no public Lifetime; ~60% less than Flux Charts ,998 or Zeiierman ,999)**, `+ EU VAT where applicable`, billed via Merchant of Record **CopeCart** (3-day / 72-hour money-back guarantee on first card/PayPal payment).
 - **Get Started (Free Basic Plan):** [fibalgo.com/start](https://fibalgo.com/start?utm_source=github&utm_medium=profile_readme&utm_campaign=kayit100_2026w52)
 - **Web Hub Live Scanner (11-Pair Closed-Candle):** [fibalgo.com/hub/scanner](https://fibalgo.com/hub/scanner?utm_source=github&utm_medium=profile_readme&utm_campaign=kayit100_2026w52)
 - **Indicator Library:** [fibalgo.com/library](https://fibalgo.com/library?utm_source=github&utm_medium=profile_readme&utm_campaign=kayit100_2026w52)
