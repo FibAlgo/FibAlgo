@@ -13,10 +13,13 @@ Eight indicators and one library in Pine Script v6, under the MPL-2.0 license. P
 - **Highs, lows and sessions:** Previous Day and Week High-Low Outcome Record, ICT Session Killzones & Sweep Outcome Record
 - **Risk and statistics:** Risk & Reward Guardrail, Event Stats
 
-## Python and data
+## Tools, Python and data
 
+- **[position-size-calculator](https://github.com/FibAlgo/position-size-calculator)**: how many lots fit your risk in gold, forex, bitcoin and indices. One HTML file that works offline, with a Python version.
+- **[prop-firm-simulator](https://github.com/FibAlgo/prop-firm-simulator)**: your odds of passing 44 prop firm challenges, side by side, in one Python file.
 - **[technical-analysis-vs-coin-flip](https://github.com/FibAlgo/technical-analysis-vs-coin-flip)**: how often RSI, MACD, candlestick and chart patterns were right on exchange rates since 1974, next to a coin flip. You can test your own rule with it.
 - **[cot-index](https://github.com/FibAlgo/cot-index)**: the COT index of gold and 39 other futures markets as CSV and JSON, updated after every CFTC report.
+- **[pine-script-update-check](https://github.com/FibAlgo/pine-script-update-check)**: what an update of your Pine Script resets in your users' settings, measured on TradingView, with a Python checker.
 
 ## Free and paid indicators
 
