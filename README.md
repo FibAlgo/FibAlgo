@@ -6,7 +6,7 @@ TradingView indicators, free trading calculators and trading guides. Website: [f
 
 ## Open-source indicators
 
-Eight indicators and one library in Pine Script v6, under the MPL-2.0 license. Pictures, code and TradingView links are in **[free-tradingview-indicators](https://github.com/FibAlgo/free-tradingview-indicators)**.
+Indicators and a library in Pine Script v6, under the MPL-2.0 license: ICT order blocks, killzones, Wyckoff, Fibonacci and more. Pictures, code and TradingView links are in **[free-tradingview-indicators](https://github.com/FibAlgo/free-tradingview-indicators)**.
 
 - **Wyckoff:** Nine Tests, and the Cause and Effect Count
 - **Fibonacci:** Closed-Candle Fib Zone Lite, Measured Move & Extension Zones, and the ClosedBarFib library
